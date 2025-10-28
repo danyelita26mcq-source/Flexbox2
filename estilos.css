@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+}
+
+/* Caja más arriba en la pantalla */
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 1vh;
+  padding-top: 30px;
+}
+
+/* Grid de dos columnas */
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  width: 900px;
+  height: 300px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Columna izquierda */
+.columna-izquierda {
+  background-color: #5EC8F2;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+/* Columna derecha */
+.columna-derecha {
+  background-color: #D9E6E5;
+  padding: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
